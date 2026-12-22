@@ -1,0 +1,5 @@
+---
+description: Referencia y alcance de DXA-QUALITY AI
+alwaysApply: true
+---
+Lee AGENTS.md y docs/ALCANCE.md. El PDF en docs/source define la aplicación. Mantén el flujo de captura DXA, revisión técnica, anotación e informe. Esta alfa es manual y no tiene modelo entrenado: no inventes detecciones, probabilidades, rendimiento ni reglas clínicas. Mantén Expo Go, procesamiento local y la separación entre etiquetas de experto e IA.
